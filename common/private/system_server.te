@@ -1,7 +1,5 @@
 allow system_server storage_stub_file:dir getattr;
 
-allow system_server adbroot_service:service_manager find;
-
 # Let system server find camera properties
 get_prop(system_server, camera2_extensions_prop)
 
